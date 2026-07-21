@@ -1,0 +1,45 @@
+.main {
+    background-color: #0E1117;
+}
+
+.block-container {
+    padding-top: 2rem;
+}
+
+h1 {
+    color: white;
+    font-weight: bold;
+}
+
+h2, h3 {
+    color: #F8F9FA;
+}
+
+[data-testid="stMetric"] {
+    background: #1B1F2A;
+    padding: 15px;
+    border-radius: 12px;
+    border: 1px solid #31333F;
+}
+
+[data-testid="stMetricValue"] {
+    color: #00E5FF;
+    font-size: 26px;
+}
+
+.stButton>button {
+    width: 100%;
+    border-radius: 10px;
+    background: #3B82F6;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+
+.stButton>button:hover {
+    background: #2563EB;
+}
+
+.stChatMessage {
+    border-radius: 12px;
+}
