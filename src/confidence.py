@@ -2,11 +2,11 @@ def check_confidence(results):
     if not results:
         return "LOW"
 
-    distance = results[0]["distance"]
+    score = results[0]["distance"]
 
-    if distance <= 1.2:
+    if score >= 0.50:
         return "HIGH"
-    elif distance <= 1.6:
+    elif score >= 0.35:
         return "MEDIUM"
     else:
         return "LOW"

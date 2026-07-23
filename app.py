@@ -65,14 +65,12 @@ with left:
 
     if uploaded_file is not None:
 
-        saved_path = save_uploaded_pdf(uploaded_file)
+        save_uploaded_pdf(uploaded_file)
 
         with st.spinner("Uploading and rebuilding FAISS index..."):
             rebuild_index()
 
         st.success("✅ PDF uploaded and indexed successfully!")
-
-        st.code(str(saved_path))
 
     st.divider()
 
@@ -155,10 +153,18 @@ with right:
         ):
 
             start = time.time()
-            results = retrieve(question)
+            results = retrieve(question, top_k=5)
             end = time.time()
 
-            answer, citation = generate_answer(results)
+            st.write("### Debug Results")
+
+            for i, r in enumerate(results):
+                st.write(
+                    f"{i+1}. {r['filename']} | Page {r['page']} | Distance {r['distance']:.4f}"
+                )
+                st.code(r["text"][:400])
+
+            answer, citation = generate_answer(question, results)
 
             confidence = check_confidence(results)
 

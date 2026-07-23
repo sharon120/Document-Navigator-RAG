@@ -52,7 +52,7 @@ try:
 
     st.dataframe(
         df,
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
@@ -246,7 +246,7 @@ try:
 
     st.dataframe(
         results_df,
-        use_container_width=True,
+        width="stretch",
         hide_index=True
     )
 
