@@ -154,7 +154,7 @@ try:
         expected_phrase = row["gold_key_phrase"]
 
         retrieved = retrieve(question, top_k=3)
-        answer, citation = generate_answer(retrieved)
+        answer, citation = generate_answer(question, retrieved)
 
         if retrieved:
 
