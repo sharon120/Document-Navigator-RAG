@@ -3,7 +3,17 @@
 A Retrieval-Augmented Generation (RAG) based document question answering system that allows users to upload PDF documents, ask natural language questions, and receive accurate answers with citations and confidence scores.
 
 ---
+## 🚀 Live Demo
 
+🔗 https://document-navigator-rag-r6xidrzsbbjwdmpscbhzqu.streamlit.app/
+
+## Features
+- PDF Upload
+- Semantic Search
+- Citation-based Answers
+- Confidence Score
+- Retrieval Trace
+- Evaluation Dashboard
 ## 📖 Project Overview
 
 Document Navigator is an AI-powered assistant that helps users search information from PDF documents.
